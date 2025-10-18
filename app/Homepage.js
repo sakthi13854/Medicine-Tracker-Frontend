@@ -43,6 +43,9 @@ const Homepage = () => {
         <TouchableOpacity style={styles.optionButton} onPress={() => navigateToPage('AdherenceInsights')}>
           <Text style={styles.optionButtonText}>Adherence Insights</Text>
         </TouchableOpacity>
+        <TouchableOpacity style={styles.optionButton} onPress={() => navigateToPage('AddSchedule')}>
+          <Text style={styles.optionButtonText}>Add Schedule</Text>
+        </TouchableOpacity>
       </View>
     </SafeAreaView>
   );

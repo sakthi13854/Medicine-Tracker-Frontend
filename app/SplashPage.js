@@ -8,7 +8,7 @@ export default function SplashPage({ navigation }) {   // ✅ accept navigation 
       <StatusBar style="auto" />
       <Text style={styles.Subtitle}>Mobile App</Text>
       <Text style={styles.description}>
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+        Welcome to our awesome medicine tracker App
       </Text>
 
       {/* ✅ navigate to Homepage when button is pressed */}
